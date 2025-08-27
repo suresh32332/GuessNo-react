@@ -1,0 +1,50 @@
+*{
+    padding: 0px;
+   
+}
+body {
+    background: rgb(105, 86, 80);
+    padding: 0px;
+    opacity: 0.9;
+}
+.head-box{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: rgb(130, 238, 238);
+    padding: 35px;
+    margin-top: 70px;
+    border-radius: 20px;
+    width: 40%;
+    left: 25%;
+    position: fixed;
+    text-align: center;
+}
+
+.head-box h1{
+    color: rgb(240, 0, 0);
+}
+.head-box input {
+    width: 80%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    text-align: center;
+    transition: border-color 0.3s ease;
+}
+#Result{
+    display:none;
+   transition: 0.2ms;
+
+}
+.head-box button{
+    background: lightblue;
+    padding: 10px;
+    border-radius: 9px;
+    border-style:hidden;
+    cursor: pointer;
+}
+.try-button {
+    display: none;
+
+}
